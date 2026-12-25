@@ -1,0 +1,11 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "transcripts",
+  "version": "0.1.0",
+  "description": "Hands every session transcript of the project, subagents included, in to your Scrailake while it grows.",
+  "author": {
+    "name": "Scrailake"
+  },
+  "repository": "https://github.com/rhauswald/scrailake-claude-plugins",
+  "keywords": ["transcript", "session", "subagents", "scrailake"]
+}

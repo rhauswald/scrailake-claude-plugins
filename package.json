@@ -1,0 +1,11 @@
+{
+  "name": "scrailake-claude-plugins",
+  "private": true,
+  "description": "Tests of the plugins. The plugins themselves need nothing but node.",
+  "scripts": {
+    "test": "cucumber-js --config plugins/transcripts/test/cucumber.mjs"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "13.2.1"
+  }
+}
