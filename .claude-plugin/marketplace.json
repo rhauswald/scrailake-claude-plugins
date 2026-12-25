@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "scrailake",
+  "description": "Claude Code plugins for Scrailake",
+  "owner": {
+    "name": "Scrailake"
+  },
+  "plugins": [
+    {
+      "name": "transcripts",
+      "description": "Hands every session transcript of the project, subagents included, in to your Scrailake while it grows.",
+      "source": "./plugins/transcripts",
+      "category": "productivity"
+    }
+  ]
+}
